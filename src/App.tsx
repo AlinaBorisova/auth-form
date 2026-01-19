@@ -1,11 +1,14 @@
+import { Suspense } from 'react'
 import './App.css'
-import { LoginForm } from './components/LoginForm'
+import { LoginForm } from './components/LoginForm/LoginForm'
 
 function App() {
 
   return (
     <>
-    <LoginForm />
+      <Suspense fallback={<div>Loading...</div>}>
+        <LoginForm />
+      </Suspense>
     </>
   )
 }
